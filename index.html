@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Information Center</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+        }
+
+        header {
+            background-color: #0046c8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #003399;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .banner {
+            background-color: #dce8ff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .banner h2 {
+            color: #0046c8;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .container h2 {
+            color: #0046c8;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #0046c8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        .contact {
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        footer {
+            background-color: #003399;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🏫 SCHOOL INFORMATION CENTER</h1>
+        <p>Welcome to Our School Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#students">Students</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="banner" id="home">
+        <h2>Welcome to Our School!</h2>
+        <p>Your source of school information and student services.</p>
+    </section>
+
+    <div class="container" id="about">
+        <h2>About Our School</h2>
+        <p style="text-align:center;">
+            Our school provides quality education and helps students
+            develop their knowledge, skills, and talents.
+        </p>
+    </div>
+
+    <div class="container" id="students">
+        <h2>Student Information</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Student Records</h3>
+                <p>View student profiles and academic information.</p>
+            </div>
+
+            <div class="card">
+                <h3>Class Schedule</h3>
+                <p>Check class schedules and subject information.</p>
+            </div>
+
+            <div class="card">
+                <h3>Enrollment</h3>
+                <p>Get information about student enrollment.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="teachers">
+        <h2>Teacher Information</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Faculty Members</h3>
+                <p>Information about our school teachers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Teacher Schedule</h3>
+                <p>View teacher schedules and consultation hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="services">
+        <h2>School Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>📚 Library</h3>
+                <p>Access learning materials and books.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Computer Laboratory</h3>
+                <p>Computer and technology learning services.</p>
+            </div>
+
+            <div class="card">
+                <h3>📝 Guidance Office</h3>
+                <p>Student counseling and assistance.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>School Email: school@example.com</p>
+        <p>Contact Number: 09123456789</p>
+        <p>Address: Your School Address</p>
+    </div>
+
+    <footer>
+        <p>© 2026 School Information Center</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
